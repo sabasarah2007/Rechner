@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Flask Rechner</title>
+</head>
+<body>
+    <h1>Einfacher Rechner</h1>
+    <form method="post">
+        <input type="text" name="zahl1" placeholder="Zahl 1" required>
+        <select name="operation">
+            <option value="add">+</option>
+            <option value="sub">−</option>
+            <option value="mul">×</option>
+            <option value="div">÷</option>
+        </select>
+        <input type="text" name="zahl2" placeholder="Zahl 2" required>
+        <button type="submit">Berechnen</button>
+    </form>
+
+    {% if ergebnis is not none %}
+        <h2>Ergebnis: {{ ergebnis }}</h2>
+    {% endif %}
+</body>
+</html>
